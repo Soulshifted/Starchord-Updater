@@ -1,8 +1,8 @@
 {
-  "preview": 27,
-  "versionCode": 27,
-  "apk": "https://github.com/Soulshifted/Starchord-Updater/releases/download/preview-27/Starchord-Preview-27.apk",
-  "size": 11242835,
-  "sha256": "04d992790876e1394f3c5a94f5e76a1be43ebf480caa260e07d91baa75df58b0",
-  "notes": "Starchord Preview 27."
+  "preview": 28,
+  "versionCode": 28,
+  "apk": "https://github.com/Soulshifted/Starchord-Updater/releases/download/preview-28/Starchord-Preview-28.apk",
+  "size": 11058659,
+  "sha256": "6683def4bd313da90d5205b30668ed90efe8e30977857aceb58ea074875d6690",
+  "notes": "Starchord Preview 28."
 }
